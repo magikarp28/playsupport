@@ -8,10 +8,12 @@ import image from "@/../public/images/paintShowcase/Rendered ant supported.webp"
 import supportIcon from "@/../public/icons/SupportedSoldier.svg";
 import printerIcon from "@/../public/icons/3dPrinter.svg";
 import PlaysuppButton from "./PlaysuppButton";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import Link from "next/link";
 
 function SupportingHome() {
   const t = useTranslations("SupportingHome");
+  const locale = useLocale();
 
   return (
     <section
@@ -64,6 +66,12 @@ function SupportingHome() {
               icon={HiOutlineDownload}
             />
           </div>
+          <Link
+            href={locale === "en" ? "/supporting" : `/${locale}/supporting`}
+            className="self-center text-sm text-rose-300 underline underline-offset-4 hover:text-rose-200"
+          >
+            {t("serviceLink")}
+          </Link>
         </div>
 
         <div className="md:basis-1/2 flex justify-center md:justify-start items-center mb-6 md:mb-0">

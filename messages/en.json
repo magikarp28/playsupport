@@ -7,6 +7,14 @@
     "contact": "Contact",
     "gamut": "Gamut Mask"
   },
+  "Legal": {
+    "privacy": "Privacy Policy",
+    "contactPrivacy": "For information about how we use your data, see our",
+    "complaints": "Consumer complaints",
+    "complaintsTitle": "Written consumer complaints",
+    "complaintsIntro": "Consumers can submit written complaints by email or post:",
+    "complaintsResponse": "We will acknowledge receipt without delay and respond in writing within 15 days of receipt, stating whether we accept the complaint as justified. We keep a record of written complaints for one year from receipt."
+  },
   "ContactPage": {
     "metadata": {
       "title": "Contact - PlaySupport miniature painting & 3D print presupporting",
@@ -120,12 +128,15 @@
     }
   },
   "SupportingPage": {
-    "title": "Miniature pre support service",
-    "description1": "We provide professional manual supports service for your warhammer-like, DnD or any other miniatures or 3D models, made with Lychee Plus software, allowing us to make optimal results for resin 3D printing.",
-    "description2": "Let us handle the creation of supports so you can focus your craft and make the best possible miniatures",
-    "description3": "You can download a free sample below to see the quality of our work.",
+    "title": "Miniature pre-support service for resin 3D printing",
+    "description1": "We create manual pre-supports in Lychee Plus for tabletop miniatures, including wargaming and D&D models, as well as other 3D models for resin printing.",
+    "description2": "We carefully place supports and check for islands, aiming for reliable prints while keeping supports easy to remove and marks to a minimum. Where appropriate, we also hollow larger miniatures to save resin.",
+    "description3": "Download a free supported miniature to see our work, or contact us for a quote for your models.",
     "buttonFree": "Free miniature",
-    "buttonQuote": "Get a Free Quote"
+    "buttonQuote": "Get a Free Quote",
+    "printingTitle": "3D printing service",
+    "printingDescription": "We also offer resin 3D printing services for miniatures.",
+    "printingDownload": "Download the 3D printing price list (Excel)"
   },
   "Hero": {
     "brand": "Playsupport",
@@ -167,6 +178,7 @@
   },
   "SupportingHome": {
     "title": "Resin 3D print pre supporting service",
+    "serviceLink": "Learn more about our miniature pre-support service",
     "item1": "Reliable supports that won't fail you",
     "item2": "Easy to remove with minimal support damage",
     "item3": "Free troubleshooting and assistance if you need dialing in settings or have printer issues",

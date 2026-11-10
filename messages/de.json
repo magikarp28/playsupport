@@ -7,6 +7,14 @@
     "contact": "Kontakt",
     "gamut": "Gamut-Maske"
   },
+  "Legal": {
+    "privacy": "Datenschutzerklärung (Englisch)",
+    "contactPrivacy": "Informationen zur Verarbeitung deiner Daten findest du in unserer",
+    "complaints": "Verbraucherbeschwerden",
+    "complaintsTitle": "Schriftliche Verbraucherbeschwerden",
+    "complaintsIntro": "Verbraucher können schriftliche Beschwerden per E-Mail oder Post einreichen:",
+    "complaintsResponse": "Wir bestätigen den Eingang unverzüglich und antworten innerhalb von 15 Tagen nach Eingang schriftlich. Dabei teilen wir mit, ob wir die Beschwerde für begründet halten. Schriftliche Beschwerden werden ab Eingang ein Jahr lang dokumentiert."
+  },
   "ContactPage": {
     "metadata": {
       "title": "Kontakt – PlaySupport Miniaturbemalung & Resin-3D-Druck Presupport-Service",
@@ -120,12 +128,15 @@
     }
   },
   "SupportingPage": {
-    "title": "Resin-3D-Druck Presupport-Service",
-    "description1": "Wir bieten professionelle manuell gesetzte Presupports für Warhammer-, D&D- und andere Miniaturen sowie 3D-Modelle für den Resin-3D-Druck.",
-    "description2": "Überlass uns das Setzen der Supports, damit du dich voll auf dein Hobby und deine Miniaturen konzentrieren kannst.",
-    "description3": "Lade dir unten eine kostenlose Beispielminiatur herunter und überzeuge dich selbst von der Qualität unserer Arbeit.",
+    "title": "Miniaturen-Presupport-Service für Resin-3D-Druck",
+    "description1": "Wir erstellen manuelle Presupports in Lychee Plus für Tabletop-Miniaturen, darunter Wargaming- und D&D-Modelle, sowie für andere 3D-Modelle für den Resin-Druck.",
+    "description2": "Wir setzen Supports sorgfältig und prüfen auf Inseln. Dabei achten wir auf zuverlässige Drucke, leicht entfernbare Supports und möglichst wenige Supportmarken. Wo es sinnvoll ist, höhlen wir größere Miniaturen aus, um Resin zu sparen.",
+    "description3": "Lade eine kostenlose Miniatur mit Supports herunter und sieh dir unsere Arbeit an, oder kontaktiere uns für ein Angebot für deine Modelle.",
     "buttonFree": "Kostenlose Miniatur",
-    "buttonQuote": "Kostenloses Angebot anfordern"
+    "buttonQuote": "Kostenloses Angebot anfordern",
+    "printingTitle": "3D-Druckservice",
+    "printingDescription": "Wir bieten auch Resin-3D-Druck für Miniaturen an.",
+    "printingDownload": "Preisliste für 3D-Druck herunterladen (Excel)"
   },
   "Hero": {
     "brand": "PlaySupport",
@@ -167,6 +178,7 @@
   },
   "SupportingHome": {
     "title": "Resin-3D-Druck Presupport-Service",
+    "serviceLink": "Mehr über unseren Miniaturen-Presupport-Service erfahren",
     "item1": "Zuverlässige Supports für erfolgreiche Drucke",
     "item2": "Leicht zu entfernen mit minimalen Supportmarken",
     "item3": "Kostenlose Fehlerbehebung und Unterstützung bei Druckereinstellungen oder Druckproblemen",

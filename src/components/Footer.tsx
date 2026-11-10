@@ -1,8 +1,14 @@
 import React from "react";
 import LogoImg from "@/../public/PlaySupportLogoFinal.svg";
 import Image from "next/image";
+import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
 
 function Footer() {
+  const locale = useLocale();
+  const t = useTranslations("Legal");
+  const prefix = locale === "en" ? "" : `/${locale}`;
+
   return (
     <footer className="w-full bg-black pt-6 ">
       <div className="container mx-auto px-4 py-8 md:py-12">
@@ -41,16 +47,24 @@ function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 pt-6 border-t border-gray-800 flex justify-between">
+        <div className="mt-8 pt-6 border-t border-gray-800 flex flex-wrap justify-between gap-2">
           <p className="text-gray-400 text-xs font-medium px-3 py-1">
             © 2026 PlaySupport. All rights reserved.
           </p>
-          <a
-            href="/privacypolicy"
-            className="text-gray-400 text-xs font-medium px-3 py-1"
-          >
-            Privacy Policy
-          </a>
+          <div className="flex flex-wrap gap-2">
+            <Link
+              href={`${prefix}/privacypolicy`}
+              className="text-gray-400 text-xs font-medium px-3 py-1 underline underline-offset-4 hover:text-white"
+            >
+              {t("privacy")}
+            </Link>
+            <Link
+              href={`${prefix}/complaints`}
+              className="text-gray-400 text-xs font-medium px-3 py-1 underline underline-offset-4 hover:text-white"
+            >
+              {t("complaints")}
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

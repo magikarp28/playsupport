@@ -26,12 +26,12 @@ export async function generateMetadata({
     path: "/supporting",
     title:
       locale === "de"
-        ? "Miniatur 3D-Druck Presupport-Service - PlaySupport"
-        : "Miniature 3D Print Presupport Service - PlaySupport",
+        ? "Miniaturen Presupport-Service für Resin-3D-Druck - PlaySupport"
+        : "Miniature Pre-Support Service for Resin 3D Printing - PlaySupport",
     description:
       locale === "de"
-        ? "Professionelle manuelle Supports fuer resin 3D-gedruckte Miniaturen und 3D-Modelle."
-        : "Professional manual pre-supports for resin 3D-printed miniatures and 3D models.",
+        ? "Manuell gesetzte Presupports für Miniaturen und 3D-Modelle, inklusive Inselprüfung. Kostenlose Beispielminiatur herunterladen und Angebot anfragen."
+        : "Manual pre-supports for miniatures and resin 3D models, with island checking. Download a free sample miniature or request a quote.",
     keywords:
       locale === "de"
         ? [
@@ -107,6 +107,24 @@ async function Page({ params }: PageProps) {
         <div className="w-full">
           <Supportperks />
         </div>
+
+        <section
+          aria-labelledby="printing-service-heading"
+          className="w-full max-w-2xl pb-12 text-center"
+        >
+          <h2 id="printing-service-heading" className="text-xl font-semibold text-slate-200">
+            {t("printingTitle")}
+          </h2>
+          <p className="mt-2 text-sm text-gray-300">{t("printingDescription")}</p>
+          <a
+            href="/Playsupport%203d%20print%20price%20list%20cjenik.xlsx"
+            download
+            className="mt-3 inline-flex items-center gap-2 text-sm text-rose-300 underline underline-offset-4 hover:text-rose-200"
+          >
+            <HiOutlineDownload aria-hidden="true" />
+            {t("printingDownload")}
+          </a>
+        </section>
       </div>
     </section>
   );

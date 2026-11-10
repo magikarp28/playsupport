@@ -3,9 +3,13 @@ import { useState } from "react";
 import { sendEmail } from "@/lib/ServerActions";
 import SubmitFormButton from "./SubmitFormButton";
 import { MdMarkEmailRead } from "react-icons/md";
+import { useLocale, useTranslations } from "next-intl";
+import Link from "next/link";
 
 function ContactForm() {
   const [formSent, setFormSent] = useState(false);
+  const locale = useLocale();
+  const t = useTranslations("Legal");
 
   return (
     <div className="w-full h-full flex justify-center items-center">
@@ -82,6 +86,15 @@ function ContactForm() {
             className="hidden"
           />
 
+          <p className="text-sm text-slate-300">
+            {t("contactPrivacy")}{" "}
+            <Link
+              href={locale === "en" ? "/privacypolicy" : `/${locale}/privacypolicy`}
+              className="underline underline-offset-4 hover:text-white"
+            >
+              {t("privacy")}
+            </Link>
+          </p>
           <SubmitFormButton />
         </form>
       )}
