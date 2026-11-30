@@ -13,7 +13,8 @@
     "complaints": "Consumer complaints",
     "complaintsTitle": "Written consumer complaints",
     "complaintsIntro": "Consumers can submit written complaints by email or post:",
-    "complaintsResponse": "We will acknowledge receipt without delay and respond in writing within 15 days of receipt, stating whether we accept the complaint as justified. We keep a record of written complaints for one year from receipt."
+    "complaintsResponse": "We will acknowledge receipt without delay and respond in writing within 15 days of receipt, stating whether we accept the complaint as justified. We keep a record of written complaints for one year from receipt.",
+    "pricingCsv": "Pricing CSV (legal file)"
   },
   "ContactPage": {
     "metadata": {
@@ -134,9 +135,16 @@
     "description3": "Download a free supported miniature to see our work, or contact us for a quote for your models.",
     "buttonFree": "Free miniature",
     "buttonQuote": "Get a Free Quote",
+    "printingEyebrow": "Resin 3D printing",
     "printingTitle": "3D printing service",
-    "printingDescription": "We also offer resin 3D printing services for miniatures.",
-    "printingDownload": "Download the 3D printing price list (Excel)"
+    "printingDescription": "We also offer a resin 3D print service for high-quality and durable 3D prints. We use ABS-like resins and perfectly dialed-in, high-resolution 3D printers.",
+    "printingResinLabel": "Resin",
+    "printingResinPrice": "0,15 €",
+    "printingResinUnit": "/ml",
+    "printingPreparationLabel": "Print preparation",
+    "printingPreparationPrice": "20 €",
+    "printingPreparationUnit": "/h",
+    "printingPreparationDetails": "Supporting, slicing, setup and cleaning"
   },
   "Hero": {
     "brand": "Playsupport",

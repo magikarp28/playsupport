@@ -13,7 +13,8 @@
     "complaints": "Verbraucherbeschwerden",
     "complaintsTitle": "Schriftliche Verbraucherbeschwerden",
     "complaintsIntro": "Verbraucher können schriftliche Beschwerden per E-Mail oder Post einreichen:",
-    "complaintsResponse": "Wir bestätigen den Eingang unverzüglich und antworten innerhalb von 15 Tagen nach Eingang schriftlich. Dabei teilen wir mit, ob wir die Beschwerde für begründet halten. Schriftliche Beschwerden werden ab Eingang ein Jahr lang dokumentiert."
+    "complaintsResponse": "Wir bestätigen den Eingang unverzüglich und antworten innerhalb von 15 Tagen nach Eingang schriftlich. Dabei teilen wir mit, ob wir die Beschwerde für begründet halten. Schriftliche Beschwerden werden ab Eingang ein Jahr lang dokumentiert.",
+    "pricingCsv": "Pricing-CSV (Rechtsdokument)"
   },
   "ContactPage": {
     "metadata": {
@@ -134,9 +135,16 @@
     "description3": "Lade eine kostenlose Miniatur mit Supports herunter und sieh dir unsere Arbeit an, oder kontaktiere uns für ein Angebot für deine Modelle.",
     "buttonFree": "Kostenlose Miniatur",
     "buttonQuote": "Kostenloses Angebot anfordern",
+    "printingEyebrow": "Resin-3D-Druck",
     "printingTitle": "3D-Druckservice",
-    "printingDescription": "Wir bieten auch Resin-3D-Druck für Miniaturen an.",
-    "printingDownload": "Preisliste für 3D-Druck herunterladen (Excel)"
+    "printingDescription": "Wir bieten auch Resin-3D-Drucke in hoher Qualität und mit hoher Haltbarkeit an. Dafür verwenden wir ABS-ähnliche Resins und optimal eingestellte 3D-Drucker mit hoher Auflösung.",
+    "printingResinLabel": "Resin",
+    "printingResinPrice": "0,15 €",
+    "printingResinUnit": "/ml",
+    "printingPreparationLabel": "Druckvorbereitung",
+    "printingPreparationPrice": "20 €",
+    "printingPreparationUnit": "/h",
+    "printingPreparationDetails": "Supports setzen, Slicen, Einrichten und Reinigen"
   },
   "Hero": {
     "brand": "PlaySupport",

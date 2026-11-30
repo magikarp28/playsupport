@@ -1,7 +1,11 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import PlaysuppButton from "@/components/PlaysuppButton";
 import Supportperks from "@/components/support-perks";
-import { HiOutlineDownload } from "react-icons/hi";
+import {
+  HiOutlineClock,
+  HiOutlineCube,
+  HiOutlineDownload,
+} from "react-icons/hi";
 import type { Metadata } from "next";
 import image from "@/../public/images/paintShowcase/Rendered ant supported.webp";
 import Image from "next/image";
@@ -110,20 +114,72 @@ async function Page({ params }: PageProps) {
 
         <section
           aria-labelledby="printing-service-heading"
-          className="w-full max-w-2xl pb-12 text-center"
+          className="w-full max-w-4xl pb-12"
         >
-          <h2 id="printing-service-heading" className="text-xl font-semibold text-slate-200">
-            {t("printingTitle")}
-          </h2>
-          <p className="mt-2 text-sm text-gray-300">{t("printingDescription")}</p>
-          <a
-            href="/Playsupport%203d%20print%20price%20list%20cjenik.xlsx"
-            download
-            className="mt-3 inline-flex items-center gap-2 text-sm text-rose-300 underline underline-offset-4 hover:text-rose-200"
-          >
-            <HiOutlineDownload aria-hidden="true" />
-            {t("printingDownload")}
-          </a>
+          <div className="relative isolate overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-slate-800/90 via-slate-900/95 to-black px-5 py-8 shadow-2xl shadow-black/30 sm:px-8 sm:py-10">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-rose-500/10 blur-3xl"
+            />
+            <div className="relative">
+              <div className="mx-auto max-w-2xl text-center">
+                <span className="inline-flex items-center gap-2 rounded-full border border-rose-300/20 bg-rose-300/5 px-3 py-1 text-xs font-medium uppercase tracking-[0.18em] text-rose-200">
+                  <span
+                    aria-hidden="true"
+                    className="h-1.5 w-1.5 rounded-full bg-rose-300"
+                  />
+                  {t("printingEyebrow")}
+                </span>
+                <h2
+                  id="printing-service-heading"
+                  className="mt-4 text-2xl font-semibold tracking-tight text-white sm:text-3xl"
+                >
+                  {t("printingTitle")}
+                </h2>
+                <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">
+                  {t("printingDescription")}
+                </p>
+              </div>
+
+              <ul className="mt-8 grid gap-4 text-left sm:grid-cols-2">
+                <li className="rounded-2xl border border-white/10 bg-black/25 p-5 sm:p-6">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-rose-300/15 bg-rose-300/10 text-rose-200">
+                    <HiOutlineCube aria-hidden="true" className="h-5 w-5" />
+                  </div>
+                  <p className="mt-5 text-sm font-medium text-slate-300">
+                    {t("printingResinLabel")}
+                  </p>
+                  <p className="mt-1 flex items-baseline gap-2">
+                    <span className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+                      {t("printingResinPrice")}
+                    </span>
+                    <span className="text-sm text-rose-200">
+                      {t("printingResinUnit")}
+                    </span>
+                  </p>
+                </li>
+                <li className="rounded-2xl border border-white/10 bg-black/25 p-5 sm:p-6">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-rose-300/15 bg-rose-300/10 text-rose-200">
+                    <HiOutlineClock aria-hidden="true" className="h-5 w-5" />
+                  </div>
+                  <p className="mt-5 text-sm font-medium text-slate-300">
+                    {t("printingPreparationLabel")}
+                  </p>
+                  <p className="mt-1 flex items-baseline gap-2">
+                    <span className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+                      {t("printingPreparationPrice")}
+                    </span>
+                    <span className="text-sm text-rose-200">
+                      {t("printingPreparationUnit")}
+                    </span>
+                  </p>
+                  <p className="mt-3 text-sm leading-6 text-slate-400">
+                    {t("printingPreparationDetails")}
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
         </section>
       </div>
     </section>

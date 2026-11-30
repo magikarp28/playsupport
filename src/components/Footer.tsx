@@ -64,6 +64,13 @@ function Footer() {
             >
               {t("complaints")}
             </Link>
+            <a
+              href="/documents/98759710_Prodaja%20na%20daljinu_Gradisce%209c%20Zagreb_1_usluge_1_20261130_1218.csv"
+              download
+              className="text-gray-400 text-xs font-medium px-3 py-1 underline underline-offset-4 hover:text-white"
+            >
+              {t("pricingCsv")}
+            </a>
           </div>
         </div>
       </div>
